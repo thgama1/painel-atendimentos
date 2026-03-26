@@ -1,0 +1,12 @@
+# Ignorar pastas de compilação do PyInstaller
+build/
+dist/
+*.spec
+
+# Ignorar DLLs (prevenção contra injeção de malware no repositório)
+*.dll
+*.exe
+
+# Ignorar cache do Python
+__pycache__/
+*.pyc
